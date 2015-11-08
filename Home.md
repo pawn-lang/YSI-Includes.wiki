@@ -1,5 +1,6 @@
-# Welcome to the YSI Wiki.
-### Still under heavy construction.
+# Welcome to the YSI Wiki!
+***
+# Still under heavy construction!
 
 
 ## [y_areas](y_areas)
