@@ -5,7 +5,6 @@
 
 ## [y_areas](y_areas)
 
-* [OnScriptInit](y_areas#onscriptinit)
 * [Area_GetEmptySlotCount](y_areas#area_getemptyslotcount)
 * [Area_AddSlots](y_areas#area_addslots)
 * [Area_IsActive](y_areas#area_isactive)
@@ -179,9 +178,7 @@
 * [Command_SetPrefixNamed](y_commands#command_setprefixnamed)
 * [Command_OnPlayerText](y_commands#command_onplayertext)
 * [Command_OnPlayerCommandText](y_commands#command_onplayercommandtext)
-* [OnScriptInit](y_commands#onscriptinit)
 * [HANDOFF](y_commands#handoff)
-* [OnScriptExit](y_commands#onscriptexit)
 * [_Command_Rebuild](y_commands#_command_rebuild)
 * [Command_IncOPCR](y_commands#command_incopcr)
 * [Command_GetEmptySlot](y_commands#command_getemptyslot)
@@ -208,8 +205,6 @@
 * [GROUP_ADD](y_groups#group_add)
 * [_Group_FakePlayer](y_groups#_group_fakeplayer)
 * [Group_IsValid](y_groups#group_isvalid)
-* [OnScriptInit](y_groups#onscriptinit)
-* [OnScriptExit](y_groups#onscriptexit)
 * [Group_Destroy](y_groups#group_destroy)
 * [_Group_TryRemove](y_groups#_group_tryremove)
 * [OnPlayerDisconnect](y_groups#onplayerdisconnect)
@@ -288,7 +283,6 @@
 * [Hooks_ComparePublics](y_hooks#hooks_comparepublics)
 * [Hooks_SortPublics](y_hooks#hooks_sortpublics)
 * [Hooks_CountInvalidPublics](y_hooks#hooks_countinvalidpublics)
-* [OnScriptInit](y_hooks#onscriptinit)
 
 
 ## [y_ini](y_ini)
@@ -399,7 +393,6 @@
 * [Iter_Clear_Internal](y_iterate#iter_clear_internal)
 * [Iter_InitInternal](y_iterate#iter_initinternal)
 * [Iter_PrevInternal](y_iterate#iter_previnternal)
-* [Iter_OnScriptInit](y_iterate#iter_onscriptinit)
 * [Iter_OnPlayerConnect](y_iterate#iter_onplayerconnect)
 * [Iter_OnPlayerDisconnect](y_iterate#iter_onplayerdisconnect)
 * [Iter_OPDCInternal](y_iterate#iter_opdcinternal)
@@ -477,7 +470,6 @@
 * [Malloc_Allocate](y_malloc#malloc_allocate)
 * [Malloc_Free](y_malloc#malloc_free)
 * [Malloc_FindStackTop](y_malloc#malloc_findstacktop)
-* [OnScriptInit](y_malloc#onscriptinit)
 * [Malloc_TrySetup](y_malloc#malloc_trysetup)
 * [Malloc_OnPlayerConnect](y_malloc#malloc_onplayerconnect)
 
@@ -657,7 +649,6 @@
 * [TextR_InsertColour](y_text#textr_insertcolour)
 * [TextR_SkipChars](y_text#textr_skipchars)
 * [Styles_EntryTag](y_text#styles_entrytag)
-* [Styles_OnScriptInit](y_text#styles_onscriptinit)
 * [Styles_Reload](y_text#styles_reload)
 
 
