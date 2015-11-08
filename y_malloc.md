@@ -291,23 +291,6 @@
  
 ***
 
-#### OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Finds all "BOUNDS 0" OpCodes in the AMX and rewrites them to "NOP NOP".  The
->	byte pattern for this code is "OP_BOUNDS 0", which (AFAIK) can not appear
->	anywhere else in the DAT segment.  You can have "OP_BOUNDS" as a parameter
->	to something, but it would then be followed by an OpCode of "0", which is
->	never valid (OP_NONE).
->	I've tried to make this as resiliant as possible to being called via
->	"CallLocalFunction" as not the first callback in the script but there may
->	still be a few problems - we won't see till people start testing I guess...
- 
-***
-
 #### Malloc_TrySetup
 >* **Parameters:**
 
