@@ -48,31 +48,6 @@
  
 ***
 
-#### OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Finds three functions by prefix:
->	_yGI - An init function to set up a script using groups.
->	_yGA - An add function called when a new group is created.
->	_yGU - An update function called when a player's groups change.
- 
-***
-
-#### OnScriptExit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Destroy all this script's groups.  This is an instance of "_YSI_SpecialExit"
->	which can't be y_hooked and is called after (almost) every other callback,
->	at least after every one controlled via y_scriptinit.
- 
-***
-
 #### Group_Destroy
 >* **Parameters:**
 >	* `Group:group`: Group:group_INFO
