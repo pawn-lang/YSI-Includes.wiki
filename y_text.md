@@ -332,20 +332,6 @@
  
 ***
 
-#### Styles_OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Loads all the style files relevant to this script.  Filters by text group in
->	the XML callback.  Loops through all publics, then loops through them all
->	again to check that the current file hasn't already been loaded.  Despite
->	the filtering, it is done this way to ensure that all relevant text draw
->	styles are loaded for when we are displaying text.
- 
-***
-
 #### Styles_Reload
 >* **Parameters:**
 
