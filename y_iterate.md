@@ -486,17 +486,6 @@
  
 ***
 
-#### Iter_OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Sets up all existing iterators.  Does nothing for "XXLocal" ones, since they
->	are by definition empty when a script starts.
- 
-***
-
 #### Iter_OnPlayerConnect
 >* **Parameters:**
 >	* `playerid`: playerid_INFO
