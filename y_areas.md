@@ -1,15 +1,3 @@
-﻿#### OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Sets up required variables.  Note that this hooks "OnScriptInit",
->	"OnGameModeInit" and "OnFilterScript".  This is because ALL scripts need to
->	initialise some things, and only the master needs to initialise others.
- 
-***
-
 #### Area_GetEmptySlotCount
 >* **Parameters:**
 
