@@ -424,16 +424,6 @@
  
 ***
 
-#### OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Add all local commands in to the system.
- 
-***
-
 #### HANDOFF
 >* **Parameters:**
 
@@ -441,16 +431,6 @@
 >	* -
 >* **Remarks:**
 >	Passes additional commands data to the new master.
- 
-***
-
-#### OnScriptExit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	When a script ends, update the status of any new callback hooks.
  
 ***
 
