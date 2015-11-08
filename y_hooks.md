@@ -233,16 +233,3 @@
 >	* -
 >* **Remarks:**
 >	Counts the number of public functions that have had their names erased.
- 
-***
-
-#### OnScriptInit
->* **Parameters:**
-
->* **Returns:**
->	* -
->* **Remarks:**
->	Call the main hook run code, then advance the ALS chain.
- 
-***
-
