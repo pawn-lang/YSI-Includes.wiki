@@ -206,7 +206,7 @@
  
 ***
 
-#### Group_SetGane
+#### Group_SetGang
 >* **Parameters:**
 >	* `Group:g`: Group:g_INFO
 >	* `bool:n`: bool:n_INFO
