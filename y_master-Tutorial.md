@@ -124,17 +124,25 @@ y_master on the other hand, when using `foreign` and `global` will give relevant
 warnings and errors when you misspell function names and get parameters wrong
 (as with any other function call).
 
-### `return`
+### `void:`
 
-`global` functions MUST return something, even if it's just `1` or `0` to
-satisfy that requirement:
+If a `global` function doesn't return something, it must be explicitly marked as such:
 
 ```pawn
 global NoReturn()
 {
-    return 0;
+    // Wrong.
 }
 ```
+
+```pawn
+global void:NoReturn()
+{
+    // Right.
+}
+```
+
+### `string:`
 
 They can also return strings if they are declared using `string:`:
 
@@ -148,7 +156,7 @@ global string:StringReturn()
 ```
 
 The return string MUST have size `YSI_MAX_STRING`, but you can set how big this
-is if you want (default 130):
+is if you want (default 144):
 
 ```pawn
 #define YSI_MAX_STRING 512
