@@ -209,3 +209,5 @@ Notes:
 2. This has a call to another `yield` iterator.  Any valid code can be used in these functions (even recursion).
 
 3. Some returns are in loops, some aren't.  It doesn't matter.
+
+4. The inner `yield` function uses post-increment on the `yield return` line.  This will also work correctly and pass the old value to the loop.
