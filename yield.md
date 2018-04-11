@@ -90,3 +90,122 @@ foreach (new i : Powers(2))
 ```
 
 So for each iteration of that loop, just a little bit of the iterator function is run.
+
+### Every Value
+
+Standard special iterator functions end when they return a certain value - by default this is `cellmin`, but it can be changed.  However, this means that there is always at least one value that can't be part of the loop ever.  Maybe that's not a problem, but `yield` iterators don't have that problem:
+
+```pawn
+iterfunc stock Number()
+{
+	new x = cellmin;
+	do
+	{
+		yield return x;
+		++x;
+	}
+	while (x != cellmin);
+}
+
+#define iterstart@Number iteryield
+
+foreach (new i : Number())
+{
+	printf("%d", i);
+}
+```
+
+That code will print every valid 32-bit number (so I suggest you don't actually run it).
+
+## Variants
+
+`yield` iterators can contain any code, as with normal function, and can "yield" as many things as desired.
+
+Looping over this will get every number three times in a row:
+
+```pawn
+iterfunc stock NumberThrice()
+{
+	new x = cellmin;
+	do
+	{
+		yield return x;
+		yield return x;
+		yield return x;
+		++x;
+	}
+	while (x != cellmin);
+}
+
+#define iterstart@NumberThrice iteryield
+```
+
+A `Range` function (y_iterate actually already has one of these, not written like this as it is an old-style standard special iterator, but this is a good example anyway):
+
+```pawn
+iterfunc stock Range(start, end, step = 1)
+{
+	if (step < 0)
+	{
+		while (end < start)
+		{
+			yield return start;
+			start += step;
+		}
+	}
+	else
+	{
+		while (start < end)
+		{
+			yield return start;
+			start += step;
+		}
+	}
+}
+
+#define iterstart@Range iteryield
+```
+
+Return the numbers from 0-20.  This example is not at all the easiest way of doing this, but shows a number of other techniques:
+
+```pawn
+iterfunc stock XToY(x, y)
+{
+	while (x != y)
+		yield return x++;
+}
+
+#define iterstart@XToY iteryield
+
+iterfunc stock ZeroToTwenty()
+{
+	yield return 0;
+	foreach (new i : XToY(1, 10))
+		yield return i;
+	yield return 10;
+	yield return 11;
+	yield return 12;
+	yield return 13;
+	for (new i = 0; i != 3; ++i)
+		yield return i + 14;
+	yield return 17;
+	for (new i = 0; i != 100; ++i)
+	{
+		if (i == 3)
+			yield break;
+		else
+			yield return i + 18;
+	}
+	yield return 101;
+}
+
+#define iterstart@ZeroToTwenty iteryield
+```
+
+Notes:
+
+1. Because of `yield break;`, the higher numbers will never be passed to `foreach`.
+
+2. This has a call to another `yield` iterator.  Any valid code can be used in these functions (even recursion).
+
+3. Some returns are in loops, some aren't.  It doesn't matter.
