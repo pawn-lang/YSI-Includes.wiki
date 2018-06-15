@@ -37,7 +37,7 @@ global MyFunc(a, string:b[])
 }
 ```
 
-### `foriegn`
+### `foreign`
 
 The `foreign` keyword means "this function is defined somewhere, but not here",
 and is used in basically the same way as `forward` (as seen above). One feature
