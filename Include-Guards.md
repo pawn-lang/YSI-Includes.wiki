@@ -1,1 +1,0 @@
-https://github.com/pawn-lang/compiler/wiki/Include-Guards
